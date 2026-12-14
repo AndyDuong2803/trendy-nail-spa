@@ -1,0 +1,147 @@
+:root {
+  --tiffany: #81d8d0;
+  --tiffany-dark: #20524e;
+  --text-on-dark: #f1faf9;
+}
+
+html { scroll-padding-top: 100px; }
+html, body { background-color: #e7f5f3; }
+footer { background: radial-gradient(ellipse at bottom right, #163e3a, #081815 66%); }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--tiffany);
+  outline-offset: 3px;
+}
+
+.header-area .logo-img { object-fit: contain; }
+footer .logo-footer { object-fit: contain; }
+.main-banner .left-content .thumb { position: relative; }
+.main-banner .thumb > img,
+#menu-about .leather img,
+#menu-services .trend-group img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.main-banner .thumb .overlay {
+  position: absolute;
+  inset: 0;
+  height: auto;
+  padding: 0;
+  background: rgba(6, 20, 19, .43);
+  opacity: 1;
+  pointer-events: none;
+}
+
+#top .left-content .inner-content h1 {
+  color: var(--tiffany);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 300;
+  letter-spacing: 4px;
+  line-height: 1.2;
+  margin: -10px 0 20px;
+  text-transform: uppercase;
+}
+
+#top .right-content .tile-link {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+
+#top .right-content .thumb:focus-within .hover-content {
+  opacity: 1;
+  visibility: visible;
+}
+
+#top .main-border-button a {
+  color: #102f2c;
+  background: var(--tiffany);
+}
+
+#top .main-border-button a:hover,
+#menu-about .booking-now-border:hover {
+  color: #102f2c !important;
+}
+
+#menu-specialties .section-heading h2,
+#menu-services .section-heading h2,
+#menu-gallery .section-heading h2,
+#menu-services .title-big,
+#menu-services .color-price,
+#menu-about .left-content h2 {
+  color: var(--tiffany-dark);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+#menu-specialties .section-heading span,
+#menu-services .section-heading span,
+#menu-services .title-small,
+#menu-about .left-content > span,
+#subs li span,
+#subs li span a {
+  color: #234643;
+}
+
+#menu-specialties .item img,
+#menu-gallery .item img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+#menu-services .trend-group .service_item .row { align-items: baseline; }
+#menu-services .trend-group .title-small .color-price {
+  min-width: max-content;
+}
+#menu-about .booking-now-border {
+  color: var(--tiffany-dark) !important;
+  border-color: var(--tiffany-dark) !important;
+}
+#subs li { color: var(--tiffany-dark); }
+#subs iframe { display: block; }
+#subs .hours-row { flex-wrap: nowrap; }
+#subs .hours-row .column-left { width: 5rem; }
+#subs .hours-row .col-8 { max-width: fit-content; white-space: nowrap; }
+footer .under-footer p { margin: 0; }
+
+@media (max-width: 1023px) {
+  .main-banner { padding-top: 100px; }
+}
+
+@media (max-width: 991px) {
+  #top .left-content .thumb .inner-content {
+    left: max(24px, 10vw);
+    right: 24px;
+    width: auto;
+    text-align: left;
+    transform: translateY(-50%);
+  }
+  .header-area .main-nav .menu-trigger:not(.active) span,
+  .header-area .main-nav .menu-trigger span::before,
+  .header-area .main-nav .menu-trigger span::after { background-color: var(--tiffany); }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .header-area .main-nav .nav li { padding-inline: 8px; }
+  .header-area .main-nav .nav li a { font-size: 13px; }
+}
+
+@media (max-width: 767px) {
+  #top .right-content > .row > .col-md-6 { flex: 0 0 50%; max-width: 50%; }
+  #top .right-content .right-first-image .inner-content h4 {
+    font-size: clamp(.8rem, 4vw, 1.25rem);
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+  }
+  #top .right-content .right-first-image .inner-content span { font-size: .85rem; }
+  #top .right-content .hover-content { display: none; }
+  #menu-services .trend-group > div:not(.line-dash) { padding-inline: 23px; }
+  #menu-services .trend-group img { max-height: 245px; }
+  #subs { padding-inline: 15px; }
+  #menu-about .right-content { margin-top: 24px; }
+  #aboutGallery > div { width: 50%; padding: 0 5px 10px; }
+  #subs .hours-row { margin-left: 0; }
+}
