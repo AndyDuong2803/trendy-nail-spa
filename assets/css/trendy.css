@@ -101,6 +101,23 @@ footer .logo-footer { object-fit: contain; }
   border-color: var(--tiffany-dark) !important;
 }
 #subs li { color: var(--tiffany-dark); }
+#subs .location-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+#subs .location-tags a {
+  border: 1px solid #8fb8b3;
+  border-radius: 4px;
+  padding: 3px 7px;
+  font-size: 13px;
+}
+#subs .location-tags a:hover,
+#subs .location-tags a:focus-visible {
+  color: var(--tiffany-dark);
+  background: #d1ece8;
+}
 #subs iframe { display: block; }
 #subs .hours-row { flex-wrap: nowrap; }
 #subs .hours-row .column-left { width: 5rem; }
