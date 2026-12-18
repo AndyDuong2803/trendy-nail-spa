@@ -162,3 +162,9 @@ footer .under-footer p { margin: 0; }
   #aboutGallery > div { width: 50%; padding: 0 5px 10px; }
   #subs .hours-row { margin-left: 0; }
 }
+
+#pedicure ~ .pedi-row, .pedi-row{margin-left:0}
+.pedi-row .color-price{text-align:right}
+@media(min-width:768px){.pedi-row{padding-left:15px}}
+.pedi-row{max-width:100%}.pedi-row .service_item{max-width:460px}.pedi-row .title-big{font-size:inherit}
+.pedi-row{padding-left:15px}
